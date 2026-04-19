@@ -32,7 +32,7 @@
     "embla-carousel-react": "^8.6.0",
     "lucide-react": "^0.536.0",
     "motion": "^12.23.22",
-    "next": "15.4.5",
+    "next": "15.4.10",
     "next-sanity": "^11.4.2",
     "react": "19.1.0",
     "react-dom": "19.1.0",
